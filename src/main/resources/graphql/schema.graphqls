@@ -1,0 +1,14 @@
+type User {
+  id: ID!
+  username: String!
+  email: String!
+}
+
+type Query {
+  getAllUser: [User!]!
+  getUserByName(username: String!) : User
+}
+
+type Mutation{
+  updateUser(id : ID!, name:String!) : User 
+}

@@ -1,0 +1,5 @@
+accountId,amount,txnType
+ACC1001,500,D
+ACC1002,1500,W
+ACC1003,0,D
+ACC9999,1000,W
